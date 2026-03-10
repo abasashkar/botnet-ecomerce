@@ -1,0 +1,132 @@
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+html[b-e563ziwapc] {
+  scroll-behavior: smooth;
+}
+
+body[b-e563ziwapc] {
+  background: radial-gradient(circle at top left, #f5f7ff 0, #ffffff 45%, #f9fafb 100%);
+}
+
+.main-navbar[b-e563ziwapc] {
+  background: radial-gradient(circle at top left, #020617 0, #020617 35%, #0b1120 100%);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+  backdrop-filter: blur(18px);
+}
+
+.navbar-brand[b-e563ziwapc] {
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+}
+
+.brand-pill[b-e563ziwapc] {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: conic-gradient(from 160deg, #38bdf8, #6366f1, #a855f7, #38bdf8);
+  color: #0f172a;
+}
+
+.brand-text[b-e563ziwapc] {
+  color: #e5e7eb;
+}
+
+a.nav-link[b-e563ziwapc] {
+  font-weight: 500;
+  color: #e5e7eb;
+  position: relative;
+}
+
+.navbar-nav .nav-link[b-e563ziwapc]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 4px;
+  width: 100%;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+  transform: scaleX(0);
+  transform-origin: center;
+  opacity: 0;
+  transition: transform 0.18s ease-out, opacity 0.18s ease-out;
+}
+
+.navbar-nav .nav-link:hover[b-e563ziwapc]::after {
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+.navbar-nav .nav-link.active-nav[b-e563ziwapc]::after {
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+.hero-section[b-e563ziwapc] {
+  background: linear-gradient(135deg, #111827, #1f2937);
+  border-radius: 1.5rem;
+  color: #f9fafb;
+}
+
+.hero-section .btn-primary[b-e563ziwapc] {
+  background-color: #f97316;
+  border-color: #ea580c;
+}
+
+.hero-section .btn-primary:hover[b-e563ziwapc] {
+  background-color: #ea580c;
+  border-color: #c2410c;
+}
+
+.product-card[b-e563ziwapc] {
+  border: 0;
+  border-radius: 1rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.product-card:hover[b-e563ziwapc] {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.12);
+}
+
+.price-tag[b-e563ziwapc] {
+  color: #16a34a;
+}
+
+.footer[b-e563ziwapc] {
+  border-top: 1px solid rgba(15, 23, 42, 0.06);
+  background-color: #f9fafb;
+  line-height: 56px;
+}
+
+.btn-primary[b-e563ziwapc] {
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  border: none;
+}
+
+.btn-primary:hover[b-e563ziwapc] {
+  background: linear-gradient(135deg, #1d4ed8, #4338ca);
+}
+
+.btn-outline-secondary:hover[b-e563ziwapc] {
+  background-color: #e5e7eb;
+}
+
+.auth-page[b-e563ziwapc] {
+  min-height: calc(100vh - 140px);
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.auth-card[b-e563ziwapc] {
+  border-radius: 1.5rem;
+  backdrop-filter: blur(18px);
+  background: rgba(255, 255, 255, 0.92);
+}
