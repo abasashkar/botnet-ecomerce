@@ -7,6 +7,10 @@
 <div class="row justify-content-center">
     <div class="col-12 col-md-8 col-lg-6">
         <div class="card shadow-lg product-card">
+            @if (!string.IsNullOrEmpty(Model.ImageUrl))
+            {
+                <img src="@Model.ImageUrl" alt="@Model.Name" class="card-img-top" style="object-fit: contain; max-height: 320px; background: #f8f9fa;" />
+            }
             <div class="card-body">
                 <h2 class="card-title mb-3">@Model.Name</h2>
                 <p class="lead price-tag mb-3">@Model.Price.ToString("C")</p>

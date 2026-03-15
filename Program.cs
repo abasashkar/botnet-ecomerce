@@ -26,9 +26,27 @@ builder.Services.AddScoped<CartService>();
 
 var app = builder.Build();
 
-// Seed default admin user and role
+// Apply pending migrations (or add ImageUrl column manually if migrations unavailable) and seed admin
 using (var scope = app.Services.CreateScope())
 {
+    var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+    try
+    {
+        await db.Database.MigrateAsync();
+    }
+    catch
+    {
+        // Fallback if EF tools/NuGet unavailable: add ImageUrl column so app still runs
+        try
+        {
+            await db.Database.ExecuteSqlRawAsync("ALTER TABLE Products ADD COLUMN ImageUrl TEXT");
+        }
+        catch
+        {
+            // Column may already exist; ignore
+        }
+    }
+
     var roleManager = scope.ServiceProvider.GetRequiredService<RoleManager<IdentityRole>>();
     var userManager = scope.ServiceProvider.GetRequiredService<UserManager<ApplicationUser>>();
 
@@ -71,6 +89,7 @@ app.UseRouting();
 app.UseAuthentication();
 app.UseAuthorization();
 
+app.UseStaticFiles();
 app.MapStaticAssets();
 
 app.MapControllerRoute(

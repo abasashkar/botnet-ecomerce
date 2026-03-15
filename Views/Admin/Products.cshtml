@@ -18,6 +18,7 @@ else
         <table class="table table-striped align-middle">
             <thead>
                 <tr>
+                    <th>Image</th>
                     <th>Name</th>
                     <th>Price</th>
                     <th>Description</th>
@@ -28,6 +29,16 @@ else
                 @foreach (var product in Model)
                 {
                     <tr>
+                        <td>
+                            @if (!string.IsNullOrEmpty(product.ImageUrl))
+                            {
+                                <img src="@product.ImageUrl" alt="@product.Name" class="rounded" style="max-height: 48px; max-width: 64px; object-fit: cover;" />
+                            }
+                            else
+                            {
+                                <span class="text-muted small">—</span>
+                            }
+                        </td>
                         <td>@product.Name</td>
                         <td>@product.Price.ToString("C")</td>
                         <td>@product.Description</td>

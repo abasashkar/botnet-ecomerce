@@ -213,3 +213,4 @@
 /Users/abasashkar/dotnet/EcommerceApp/obj/Debug/net10.0/compressed/3ztesqw9lz-{0}-iy2kwlxuzd-iy2kwlxuzd.gz
 /Users/abasashkar/dotnet/EcommerceApp/obj/Debug/net10.0/compressed/waomsk2n1j-{0}-7b1kznf1u4-7b1kznf1u4.gz
 /Users/abasashkar/dotnet/EcommerceApp/obj/Debug/net10.0/compressed/h41kxbchkj-{0}-7b1kznf1u4-7b1kznf1u4.gz
+/Users/abasashkar/dotnet/EcommerceApp/obj/Debug/net10.0/EcommerceApp.sourcelink.json

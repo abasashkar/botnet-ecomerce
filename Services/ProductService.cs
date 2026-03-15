@@ -29,9 +29,16 @@ namespace EcommerceApp.Services
             await _context.SaveChangesAsync();
         }
 
-        public async Task UpdateProduct(Product product)
+        /// <param name="product">Form data (name, price, description). Not attached to context.</param>
+        /// <param name="newImageUrl">If set, use this as ImageUrl; if null, keep existing ImageUrl.</param>
+        public async Task UpdateProduct(Product product, string? newImageUrl = null)
         {
-            _context.Products.Update(product);
+            var existing = await _context.Products.FindAsync(product.Id);
+            if (existing == null) return;
+            existing.Name = product.Name;
+            existing.Price = product.Price;
+            existing.Description = product.Description;
+            existing.ImageUrl = newImageUrl ?? existing.ImageUrl;
             await _context.SaveChangesAsync();
         }
 
